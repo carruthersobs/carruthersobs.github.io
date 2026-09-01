@@ -1,13 +1,19 @@
 :root {
   --basewidth: 120ch;
+  --c1: #092264;
+  --c2: #373773;
+  --c3: #5277a1;
+  --c4: #faac86;
+  --c5: #fdd4c0;
 }
+
 body {
   margin: 0;
 
   /* Animated contour background is drawn by background.js onto #bg-canvas;
      this solid colour is the backdrop the gray lines sit on. */
   background-color: #ffffff;
-  font-family: "Public Sans", Helvetica, Arial, sans-serif;
+  font-family: Helvetica, "Public Sans", Arial, sans-serif;
 
   /* Full-height flex column so a short <main> still pushes the footer to the
      bottom of the viewport (footer scrolls away normally when content is tall). */
@@ -76,7 +82,7 @@ nav {
 
 nav li {
     /* color: white; */
-    color: black;
+    /* color: var(--c2); */
     text-decoration: none;
     margin: 1ch;
     font-size: 18px;
@@ -198,6 +204,11 @@ section img {
   width: 100%;
 }
 
+video {
+  width: 100%;
+}
+
+
 /* center contents of a container */
 .center {
   display: flex;
@@ -217,6 +228,7 @@ figure {
 }
 
 figcaption {
+  font-style: italic;
   text-align: center;
 }
 
@@ -237,5 +249,9 @@ figcaption {
   margin: 3ch;
 }
 
+a {
+  color: var(--c3);
+  text-decoration: none;
+}
 h1 { font-size:1.5em }
 h2 { font-size: 1.2em }
